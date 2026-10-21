@@ -3413,5 +3413,7 @@ async def confidence_policy() -> dict[str, Any]:
 if __name__ == "__main__":
     import uvicorn
 
+import utils.transport
+import utils.session
     logger.info("Starting server...")
     uvicorn.run(app, host="0.0.0.0", port=settings.port)
